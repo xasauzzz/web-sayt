@@ -1,0 +1,22 @@
+import { HtmlHTMLAttributes } from "react";
+
+interface ArrowIconProps extends HtmlHTMLAttributes<SVGElement> {}
+
+const ArrowIcon: React.FC<ArrowIconProps> = ({ ...props }) => {
+	return (
+		<svg
+			width="16"
+			height="24"
+			viewBox="0 0 16 24"
+			xmlns="http://www.w3.org/2000/svg"
+			{...props}
+		>
+			<path
+				d="M16 16L14.59 14.59L9 20.17V0H7V20.17L1.42 14.58L0 16L8 24L16 16Z"
+				fill="currentColor"
+			/>
+		</svg>
+	);
+};
+
+export default ArrowIcon;
