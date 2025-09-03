@@ -38,18 +38,18 @@ export default function Home() {
 
 			<Images />
 
-			<div className="w-screen h-screen absolute top-0 left-0 [background:linear-gradient(-33.26deg,rgba(11,29,38,0%)_0%,#0B1D26_100%)]" />
+			<div className="w-screen h-screen absolute z-[2] top-0 left-0 [background:linear-gradient(-33.26deg,rgba(11,29,38,0%)_10%,rgba(11,29,38,0.9)_100%)]" />
 
-			<section className="flex flex-col w-full max-w-[1920px] mx-auto relative z-10">
+			<section className="flex flex-col w-full max-w-[1920px] mx-auto relative z-2">
 				<div className="flex items-center justify-center h-screen">
-					<div className="flex flex-col gap-2 max-w-[950px]">
+					<div className="flex flex-col gap-2 max-w-[950px] mb-[15vh]">
 						<LineTitle title="A HIKING GUIDE" />
 
 						<h1 className="font-chronicle text-[88px] leading-[100px]">
 							Be Prepared For The Mountains And Beyond!
 						</h1>
 
-						<div className="flex items-center gap-4">
+						<div className="flex items-center gap-4 z-10">
 							<span className="font-bold text-lg">scroll down</span>
 
 							<ArrowIcon />
@@ -59,7 +59,6 @@ export default function Home() {
 			</section>
 
 			<div className="flex flex-col gap-[200px] w-full max-w-[1920px] mx-auto relative pt-[360px] pb-50">
-				<div className="w-screen h-[50vw] absolute top-0 left-1/2 translate-x-[-50%] [background:linear-gradient(-180deg,rgba(11,29,38,0%)_0%,#0B1D26_72%)]" />
 				{info.map((item, index) => (
 					<InfoSection key={index} number={index + 1} {...item} />
 				))}

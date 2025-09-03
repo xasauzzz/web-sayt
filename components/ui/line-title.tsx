@@ -12,7 +12,9 @@ const LineTitle: React.FC<LineTitleProps> = ({
 		<div className={cn("flex items-center gap-2", className)}>
 			<div className="bg-accent h-0.5 w-18" />
 
-			<span className="text-accent text-lg">{title}</span>
+			<span className="text-accent text-lg font-bold tracking-[6px]">
+				{title}
+			</span>
 		</div>
 	);
 };
