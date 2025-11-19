@@ -23,7 +23,7 @@ const Footer = () => {
 					<div className="flex flex-col gap-6 h-full flex-1">
 						<LogoIcon />
 
-						<p className="text-lg font-bold leading-8">
+						<p className="text-lg font-bold leading-8 max-w-[303px]">
 							Get out there & discover your next slope, mountain & destination!
 						</p>
 					</div>

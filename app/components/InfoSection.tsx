@@ -32,7 +32,7 @@ const InfoSection: React.FC<InfoSectionProps> = ({
 				)}
 			>
 				<div className="flex flex-col gap-[27px] max-w-[632px] w-full relative">
-					<span className="absolute top-[-103px] left-[-150px] text-[240px] opacity-10 font-bold leading-60">
+					<span className="absolute top-[-123px] left-[-150px] text-[240px] opacity-10 font-bold leading-60">
 						{`0${number}`}
 					</span>
 

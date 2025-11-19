@@ -42,7 +42,7 @@ export default function Home() {
 
 			<section className="flex flex-col w-full max-w-[1920px] mx-auto relative z-2">
 				<div className="flex items-center justify-center h-screen">
-					<div className="flex flex-col gap-2 max-w-[950px] mb-[15vh]">
+					<div className="flex flex-col gap-8 max-w-[950px] mb-[15vh]">
 						<LineTitle title="A HIKING GUIDE" />
 
 						<h1 className="font-chronicle text-[88px] leading-[100px]">

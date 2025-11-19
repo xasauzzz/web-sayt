@@ -10,11 +10,11 @@ const Contacts = () => {
 				</span>
 			</div>
 
-			<a href="https://t.me/MONEYONCODE">
+			<a href="https://www.instagram.com/xasanuzzz?igsh=NDkzMzUwaWNrYXR4">
 				<InstIcon />
 			</a>
 
-			<a href="https://t.me/MONEYONCODE">
+			<a href="https://www.instagram.com/xasanuzzz?igsh=NDkzMzUwaWNrYXR4">
 				<TwitterIcon />
 			</a>
 		</div>
